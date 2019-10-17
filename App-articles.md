@@ -3,10 +3,10 @@ The articles of this app are written in simple html. As of now, all the articles
 
 Each article must contain the following:
 
-Thumbnail image - for the card view in home page. Name of the thumbnail image should be same as that of html file, but with prefix thumb_img_
-e.g. if html file name is 12345 --> thumbnail image filename should be thumb_img_12345
-articleContent - this will be a url to the article html file.
-articleTitle - self-explanatory
+Thumbnail image - for the card view in home page. Name of the thumbnail image should be same as that of html file, but with prefix `thumb_img_`
+e.g. if html file name is `art_12345` --> thumbnail image filename should be `thumb_img_art_12345`
+articleContent - this will be the unique id for each article.
+articleTitle - give a catchy title to each article.
 Date (optional)
 contentSummary - a brief summary of the article.
 thumbnailPath - a path to the thumbnail file in the article's directory.
