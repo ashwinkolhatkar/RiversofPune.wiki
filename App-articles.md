@@ -10,7 +10,7 @@ articleTitle - give a catchy title to each article.
 Date (optional)
 contentSummary - a brief summary of the article.
 thumbnailPath - a path to the thumbnail file in the article's directory.
-These fields must be specified in a json file which will be named as <article_id>.json
+These fields must be specified in a json file which will be named as `<article_id>.json`
 Here is a sample json file for reference:
 ```
 {
